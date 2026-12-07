@@ -15,7 +15,7 @@ I'm passionate about leveraging data and artificial intelligence to solve real-w
 Driven by curiosity and a commitment to continuous learning, I'm always eager to explore new technologies, work on challenging projects, and contribute to innovative AI-driven solutions.
 
 <p align="center">
-  <img src="https://miro.medium.com/v2/resize:fit:1400/1*oUAAR9fnsmpstFhqmZZ55g.gif" alt="Data Science & Machine Learning Animation" width="450"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=10B981&background=0F172A&center=false&vCenter=true&width=600&height=120&lines=%24+python+train_model.py+--epochs+50;%5BINFO%5D+Loading+multispectral+dataset...;%5BINFO%5D+Model+converged+%7C+Val+Accuracy%3A+96.4%25;%5BREADY%5D+Deployed+to+production." alt="ML Terminal" />
 </p>
 
 ---
