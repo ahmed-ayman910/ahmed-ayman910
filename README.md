@@ -15,7 +15,7 @@ I'm passionate about leveraging data and artificial intelligence to solve real-w
 Driven by curiosity and a commitment to continuous learning, I'm always eager to explore new technologies, work on challenging projects, and contribute to innovative AI-driven solutions.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=10B981&background=0F172A&center=false&vCenter=true&width=600&height=120&lines=%24+python+train_model.py+--epochs+50;%5BINFO%5D+Loading+multispectral+dataset...;%5BINFO%5D+Model+converged+%7C+Val+Accuracy%3A+96.4%25;%5BREADY%5D+Deployed+to+production." alt="ML Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1000&color=10B981&background=0F172A&center=false&vCenter=true&width=600&height=110&lines=%24+whoami;%3E+Ahmed+Ayman;%24+cat+role.txt;%3E+Data+Scientist+%26+Machine+Learning+Engineer" alt="Terminal Bio" />
 </p>
 
 ---
